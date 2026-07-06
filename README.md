@@ -1,1 +1,2 @@
 # simple
+basics of program..
